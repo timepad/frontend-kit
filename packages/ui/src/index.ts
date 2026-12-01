@@ -35,5 +35,6 @@ export { Snackbar } from "./components/Snackbar";
 export { Switch } from "./components/Switch";
 export { Tabbar } from "./components/Tabbar";
 export { TabsButton } from "./components/TabsButton";
+export { TertiaryBanner } from "./components/TertiaryBanner";
 export { Textarea } from "./components/Textarea";
 export { Typography } from "./components/Typography";
