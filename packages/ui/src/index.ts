@@ -28,6 +28,7 @@ export {
   useLayerHost,
 } from "./primitives/Layer";
 export { Link } from "./components/Link";
+export { MaskedInput } from "./components/MaskedInput";
 export { Modal } from "./components/Modal";
 export { Radio } from "./components/Radio";
 export { Snackbar } from "./components/Snackbar";
