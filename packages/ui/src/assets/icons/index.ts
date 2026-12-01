@@ -106,6 +106,7 @@ import IconUnlocked32Fill from "./actions/Unlocked-32-Fill.svg?react";
 import IconUnlocked32Outline from "./actions/Unlocked-32-Outline.svg?react";
 
 //alerts
+import IconAlertOctagon24Fill from "./alerts/AlertOctagon-24-Fill.svg?react";
 import IconInfoCircle16Fill from "./alerts/InfoCircle-16-Fill.svg?react";
 import IconInfoCircle16Outline from "./alerts/InfoCircle-16-Outline.svg?react";
 import IconInfoCircle24Fill from "./alerts/InfoCircle-24-Fill.svg?react";
@@ -318,6 +319,7 @@ export {
     IconUnlocked32Outline,
 
     //alerts
+    IconAlertOctagon24Fill,
     IconInfoCircle16Fill,
     IconInfoCircle16Outline,
     IconInfoCircle24Fill,
