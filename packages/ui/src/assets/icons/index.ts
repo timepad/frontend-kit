@@ -179,6 +179,7 @@ import IconRedo16Outline from "./arrows/Redo-16-Outline.svg?react";
 import IconRedo24Outline from "./arrows/Redo-24-Outline.svg?react";
 import IconRedo32Outline from "./arrows/Redo-32-Outline.svg?react";
 import IconRefresh16Outline from "./arrows/Refresh-16-Outline.svg?react";
+import IconRefresh20Outline from "./arrows/Refresh-20-Outline.svg?react";
 import IconRefresh24Outline from "./arrows/Refresh-24-Outline.svg?react";
 import IconRefresh32Outline from "./arrows/Refresh-32-Outline.svg?react";
 import IconSort16Outline from "./arrows/Sort-16-Outline.svg?react";
@@ -392,6 +393,7 @@ export {
     IconRedo24Outline,
     IconRedo32Outline,
     IconRefresh16Outline,
+    IconRefresh20Outline,
     IconRefresh24Outline,
     IconRefresh32Outline,
     IconSort16Outline,
