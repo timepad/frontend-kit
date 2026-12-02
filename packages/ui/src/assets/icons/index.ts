@@ -413,6 +413,4 @@ export {
     IconUser16Outline,
     IconUser24Outline,
     IconUser32Outline,
-    IconDocument24Fill,
-    IconDocument32Fill,
 };
