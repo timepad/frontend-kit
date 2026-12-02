@@ -13,6 +13,7 @@ const CellComponent: FC<ICellProps> = ({
   align = "center",
   backgroundColor,
   withSeparator = false,
+  withHover = false,
   style,
   children,
   ...rest
@@ -22,6 +23,7 @@ const CellComponent: FC<ICellProps> = ({
       [`padding-${horizontalPadding}`]: true,
       [`padding-vertical-${verticalPadding}`]: true,
       [`align-${align}`]: true,
+      "with-hover": withHover,
     }),
     className,
   );
@@ -30,7 +32,10 @@ const CellComponent: FC<ICellProps> = ({
     ? ({ "--fk-cell-bg-color": backgroundColor } as CSSProperties)
     : undefined;
 
-  const bodyClassName = component("cell", "body")({
+  const bodyClassName = component(
+    "cell",
+    "body",
+  )({
     "with-separator": withSeparator,
   });
 
