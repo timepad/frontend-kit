@@ -30,18 +30,27 @@ export default meta;
 
 type Story = StoryObj<typeof meta>;
 
+const dashedFrameStyle = {
+  background: "var(--fk-bg-stroke)",
+  padding: 24,
+  boxSizing: "border-box",
+} as const;
+
 export const Playground: Story = {
   render: ({ flow, variant }) => {
+    const frameStyle =
+      variant === "dashed" ? dashedFrameStyle : undefined;
+
     if (flow === "vertical") {
       return (
-        <div style={{ display: "flex", height: 600, width: 200 }}>
+        <div style={{ ...frameStyle, display: "flex", height: 600, width: 200 }}>
           <Divider flow="vertical" variant={variant} />
         </div>
       );
     }
 
     return (
-      <div style={{ width: 600 }}>
+      <div style={{ ...frameStyle, width: 600 }}>
         <Divider flow="horizontal" variant={variant} />
       </div>
     );
@@ -77,14 +86,21 @@ export const Dashed: Story = {
   render: ({ flow, variant }) => {
     if (flow === "vertical") {
       return (
-        <div style={{ display: "flex", height: 600, width: 200 }}>
+        <div
+          style={{
+            ...dashedFrameStyle,
+            display: "flex",
+            height: 600,
+            width: 200,
+          }}
+        >
           <Divider flow="vertical" variant={variant} />
         </div>
       );
     }
 
     return (
-      <div style={{ width: 600 }}>
+      <div style={{ ...dashedFrameStyle, width: 600 }}>
         <Divider flow="horizontal" variant={variant} />
       </div>
     );
