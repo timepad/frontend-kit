@@ -56,6 +56,10 @@ import IconLock24Fill from "./actions/Lock-24-Fill.svg?react";
 import IconLock24Outline from "./actions/Lock-24-Outline.svg?react";
 import IconLock32Fill from "./actions/Lock-32-Fill.svg?react";
 import IconLock32Outline from "./actions/Lock-32-Outline.svg?react";
+import IconLogout16Outline from "./actions/Logout-16-Outline.svg?react";
+import IconLogout20Outline from "./actions/Logout-20-Outline.svg?react";
+import IconLogout24Outline from "./actions/Logout-24-Outline.svg?react";
+import IconLogout32Outline from "./actions/Logout-32-Outline.svg?react";
 import IconMinus16Outline from "./actions/Minus-16-Outline.svg?react";
 import IconMinus24Outline from "./actions/Minus-24-Outline.svg?react";
 import IconMinus32Outline from "./actions/Minus-32-Outline.svg?react";
@@ -74,6 +78,10 @@ import IconPlusCircle24Fill from "./actions/PlusCircle-24-Fill.svg?react";
 import IconPlusCircle24Outline from "./actions/PlusCircle-24-Outline.svg?react";
 import IconPlusCircle32Fill from "./actions/PlusCircle-32-Fill.svg?react";
 import IconPlusCircle32Outline from "./actions/PlusCircle-32-Outline.svg?react";
+import IconSettings16Outline from "./actions/Settings-16-Outline.svg?react";
+import IconSettings20Outline from "./actions/Settings-20-Outline.svg?react";
+import IconSettings24Outline from "./actions/Settings-24-Outline.svg?react";
+import IconSettings32Outline from "./actions/Settings-32-Outline.svg?react";
 import IconShow16Fill from "./actions/Show-16-Fill.svg?react";
 import IconShow16Outline from "./actions/Show-16-Outline.svg?react";
 import IconShow24Fill from "./actions/Show-24-Fill.svg?react";
@@ -163,6 +171,7 @@ import IconChevronLeft16Outline from "./arrows/ChevronLeft-16-Outline.svg?react"
 import IconChevronLeft24Outline from "./arrows/ChevronLeft-24-Outline.svg?react";
 import IconChevronLeft32Outline from "./arrows/ChevronLeft-32-Outline.svg?react";
 import IconChevronRight16Outline from "./arrows/ChevronRight-16-Outline.svg?react";
+import IconChevronRight20Outline from "./arrows/ChevronRight-20-Outline.svg?react";
 import IconChevronRight24Outline from "./arrows/ChevronRight-24-Outline.svg?react";
 import IconChevronRight32Outline from "./arrows/ChevronRight-32-Outline.svg?react";
 import IconChevronUp16Outline from "./arrows/ChevronUp-16-Outline.svg?react";
@@ -199,6 +208,12 @@ import IconUser24Outline from "./objects/User-24-Outline.svg?react";
 import IconUser32Outline from "./objects/User-32-Outline.svg?react";
 import IconDocument24Fill from "./objects/Document-24-Fill.svg?react";
 import IconDocument32Fill from "./objects/Document-32-Fill.svg?react";
+
+//people&communications
+import IconMailCog16Outline from "./people&communications/MailCog-16-Outline.svg?react";
+import IconMailCog20Outline from "./people&communications/MailCog-20-Outline.svg?react";
+import IconMailCog24Outline from "./people&communications/MailCog-24-Outline.svg?react";
+import IconMailCog32Outline from "./people&communications/MailCog-32-Outline.svg?react";
 
 
 export {
@@ -260,6 +275,10 @@ export {
     IconLock24Outline,
     IconLock32Fill,
     IconLock32Outline,
+    IconLogout16Outline,
+    IconLogout20Outline,
+    IconLogout24Outline,
+    IconLogout32Outline,
     IconMinus16Outline,
     IconMinus24Outline,
     IconMinus32Outline,
@@ -278,6 +297,10 @@ export {
     IconPlusCircle24Outline,
     IconPlusCircle32Fill,
     IconPlusCircle32Outline,
+    IconSettings16Outline,
+    IconSettings20Outline,
+    IconSettings24Outline,
+    IconSettings32Outline,
     IconShow16Fill,
     IconShow16Outline,
     IconShow24Fill,
@@ -367,6 +390,7 @@ export {
     IconChevronLeft24Outline,
     IconChevronLeft32Outline,
     IconChevronRight16Outline,
+    IconChevronRight20Outline,
     IconChevronRight24Outline,
     IconChevronRight32Outline,
     IconChevronUp16Outline,
@@ -403,4 +427,10 @@ export {
     IconUser32Outline,
     IconDocument24Fill,
     IconDocument32Fill,
+
+    //people&communications
+    IconMailCog16Outline,
+    IconMailCog20Outline,
+    IconMailCog24Outline,
+    IconMailCog32Outline,
 };
