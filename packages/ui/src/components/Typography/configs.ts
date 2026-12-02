@@ -80,6 +80,7 @@ export const HEADER_VARIANT_CONFIG: Record<
 export type ParagraphVariantTag =
   | "P1 REGULAR"
   | "P2 REGULAR"
+  | "P3 ACCENT"
   | "P3 BOLD"
   | "P3 SEMIBOLD"
   | "P3 REGULAR"
@@ -90,6 +91,7 @@ export type ParagraphVariantTag =
 
 type ParagraphVariantConfig = {
   size: Size;
+  fontType: FontType;
   fontWeight: IParagraphVariant["fontWeight"];
   uppercase?: boolean;
 };
@@ -98,18 +100,24 @@ export const PARAGRAPH_VARIANT_CONFIG: Record<
   ParagraphVariantTag,
   ParagraphVariantConfig
 > = {
-  "P1 REGULAR": { size: 1, fontWeight: "regular" },
+  "P1 REGULAR": { size: 1, fontType: "regular", fontWeight: "regular" },
 
-  "P2 REGULAR": { size: 2, fontWeight: "regular" },
+  "P2 REGULAR": { size: 2, fontType: "regular", fontWeight: "regular" },
 
-  "P3 BOLD": { size: 3, fontWeight: "bold" },
-  "P3 SEMIBOLD": { size: 3, fontWeight: "semi-bold" },
-  "P3 REGULAR": { size: 3, fontWeight: "regular" },
+  "P3 ACCENT": { size: 3, fontType: "accent", fontWeight: "bold" },
+  "P3 BOLD": { size: 3, fontType: "regular", fontWeight: "bold" },
+  "P3 SEMIBOLD": { size: 3, fontType: "regular", fontWeight: "semi-bold" },
+  "P3 REGULAR": { size: 3, fontType: "regular", fontWeight: "regular" },
 
-  "P4 UPP BOLD": { size: 4, fontWeight: "bold", uppercase: true },
-  "P4 BOLD": { size: 4, fontWeight: "bold" },
-  "P4 SEMIBOLD": { size: 4, fontWeight: "semi-bold" },
-  "P4 REGULAR": { size: 4, fontWeight: "regular" },
+  "P4 UPP BOLD": {
+    size: 4,
+    fontType: "regular",
+    fontWeight: "bold",
+    uppercase: true,
+  },
+  "P4 BOLD": { size: 4, fontType: "regular", fontWeight: "bold" },
+  "P4 SEMIBOLD": { size: 4, fontType: "regular", fontWeight: "semi-bold" },
+  "P4 REGULAR": { size: 4, fontType: "regular", fontWeight: "regular" },
 };
 
 /* ──────────────────────────────────────────────────────────

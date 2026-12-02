@@ -62,7 +62,7 @@ export interface IHeaderVariant {
 export interface IParagraphVariant {
   variant: Extract<TypographyVariant, "paragraph">;
   size: Size;
-  fontType: Extract<FontType, "regular">;
+  fontType: FontType;
   fontWeight: Exclude<FontWeight, "medium">;
 }
 

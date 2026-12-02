@@ -13,12 +13,13 @@ export const TypographyParagraph: FC<ITypographyParagraphProps> = ({
   children,
   ...props
 }) => {
-  const { size, fontWeight, uppercase } = PARAGRAPH_VARIANT_CONFIG[tag];
+  const { size, fontType, fontWeight, uppercase } =
+    PARAGRAPH_VARIANT_CONFIG[tag];
   return (
     <TypographyBase
       variant="paragraph"
       size={size}
-      fontType="regular"
+      fontType={fontType}
       fontWeight={fontWeight}
       uppercase={uppercase}
       {...props}
