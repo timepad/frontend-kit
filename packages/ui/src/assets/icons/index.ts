@@ -210,10 +210,26 @@ import IconDocument24Fill from "./objects/Document-24-Fill.svg?react";
 import IconDocument32Fill from "./objects/Document-32-Fill.svg?react";
 
 //people&communications
+import IconMail16Fill from "./people&communications/Mail-16-Fill.svg?react";
+import IconMail16Outline from "./people&communications/Mail-16-Outline.svg?react";
+import IconMail20Fill from "./people&communications/Mail-20-Fill.svg?react";
+import IconMail20Outline from "./people&communications/Mail-20-Outline.svg?react";
+import IconMail24Fill from "./people&communications/Mail-24-Fill.svg?react";
+import IconMail24Outline from "./people&communications/Mail-24-Outline.svg?react";
+import IconMail32Fill from "./people&communications/Mail-32-Fill.svg?react";
+import IconMail32Outline from "./people&communications/Mail-32-Outline.svg?react";
 import IconMailCog16Outline from "./people&communications/MailCog-16-Outline.svg?react";
 import IconMailCog20Outline from "./people&communications/MailCog-20-Outline.svg?react";
 import IconMailCog24Outline from "./people&communications/MailCog-24-Outline.svg?react";
 import IconMailCog32Outline from "./people&communications/MailCog-32-Outline.svg?react";
+import IconPhone16Fill from "./people&communications/Phone-16-Fill.svg?react";
+import IconPhone16Outline from "./people&communications/Phone-16-Outline.svg?react";
+import IconPhone20Fill from "./people&communications/Phone-20-Fill.svg?react";
+import IconPhone20Outline from "./people&communications/Phone-20-Outline.svg?react";
+import IconPhone24Fill from "./people&communications/Phone-24-Fill.svg?react";
+import IconPhone24Outline from "./people&communications/Phone-24-Outline.svg?react";
+import IconPhone32Fill from "./people&communications/Phone-32-Fill.svg?react";
+import IconPhone32Outline from "./people&communications/Phone-32-Outline.svg?react";
 
 
 export {
@@ -429,8 +445,24 @@ export {
     IconDocument32Fill,
 
     //people&communications
+    IconMail16Fill,
+    IconMail16Outline,
+    IconMail20Fill,
+    IconMail20Outline,
+    IconMail24Fill,
+    IconMail24Outline,
+    IconMail32Fill,
+    IconMail32Outline,
     IconMailCog16Outline,
     IconMailCog20Outline,
     IconMailCog24Outline,
     IconMailCog32Outline,
+    IconPhone16Fill,
+    IconPhone16Outline,
+    IconPhone20Fill,
+    IconPhone20Outline,
+    IconPhone24Fill,
+    IconPhone24Outline,
+    IconPhone32Fill,
+    IconPhone32Outline,
 };
