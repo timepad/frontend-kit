@@ -209,11 +209,20 @@ import IconUndo32Outline from "./arrows/Undo-32-Outline.svg?react";
 import IconAddUser16Outline from "./objects/AddUser-16-Outline.svg?react";
 import IconAddUser24Outline from "./objects/AddUser-24-Outline.svg?react";
 import IconAddUser32Outline from "./objects/AddUser-32-Outline.svg?react";
+import IconCategoryPlus16Outline from "./objects/CategoryPlus-16-Outline.svg?react";
+import IconCategoryPlus20Outline from "./objects/CategoryPlus-20-Outline.svg?react";
+import IconCategoryPlus24Outline from "./objects/CategoryPlus-24-Outline.svg?react";
+import IconCategoryPlus32Outline from "./objects/CategoryPlus-32-Outline.svg?react";
 import IconUser16Outline from "./objects/User-16-Outline.svg?react";
+import IconUser20Outline from "./objects/User-20-Outline.svg?react";
 import IconUser24Outline from "./objects/User-24-Outline.svg?react";
 import IconUser32Outline from "./objects/User-32-Outline.svg?react";
 import IconDocument24Fill from "./objects/Document-24-Fill.svg?react";
 import IconDocument32Fill from "./objects/Document-32-Fill.svg?react";
+import IconRuble16Outline from "./objects/Ruble-16-Outline.svg?react";
+import IconRuble20Outline from "./objects/Ruble-20-Outline.svg?react";
+import IconRuble24Outline from "./objects/Ruble-24-Outline.svg?react";
+import IconRuble32Outline from "./objects/Ruble-32-Outline.svg?react";
 
 //people
 import IconMail16Fill from "./people/Mail-16-Fill.svg?react";
@@ -240,6 +249,18 @@ import IconUserCircle16Outline from "./people/UserCircle-16-Outline.svg?react";
 import IconUserCircle20Outline from "./people/UserCircle-20-Outline.svg?react";
 import IconUserCircle24Outline from "./people/UserCircle-24-Outline.svg?react";
 import IconUserCircle32Outline from "./people/UserCircle-32-Outline.svg?react";
+
+//places
+import IconHome16Outline from "./places/Home-16-Outline.svg?react";
+import IconHome20Outline from "./places/Home-20-Outline.svg?react";
+import IconHome24Outline from "./places/Home-24-Outline.svg?react";
+import IconHome32Outline from "./places/Home-32-Outline.svg?react";
+
+//time
+import IconCalendar16Outline from "./time/Calendar-16-Outline.svg?react";
+import IconCalendar20Outline from "./time/Calendar-20-Outline.svg?react";
+import IconCalendar24Outline from "./time/Calendar-24-Outline.svg?react";
+import IconCalendar32Outline from "./time/Calendar-32-Outline.svg?react";
 
 
 export {
@@ -454,11 +475,20 @@ export {
     IconAddUser16Outline,
     IconAddUser24Outline,
     IconAddUser32Outline,
+    IconCategoryPlus16Outline,
+    IconCategoryPlus20Outline,
+    IconCategoryPlus24Outline,
+    IconCategoryPlus32Outline,
     IconUser16Outline,
+    IconUser20Outline,
     IconUser24Outline,
     IconUser32Outline,
     IconDocument24Fill,
     IconDocument32Fill,
+    IconRuble16Outline,
+    IconRuble20Outline,
+    IconRuble24Outline,
+    IconRuble32Outline,
 
     //people
     IconMail16Fill,
@@ -485,4 +515,16 @@ export {
     IconUserCircle20Outline,
     IconUserCircle24Outline,
     IconUserCircle32Outline,
+
+    //places
+    IconHome16Outline,
+    IconHome20Outline,
+    IconHome24Outline,
+    IconHome32Outline,
+
+    //time
+    IconCalendar16Outline,
+    IconCalendar20Outline,
+    IconCalendar24Outline,
+    IconCalendar32Outline,
 };
