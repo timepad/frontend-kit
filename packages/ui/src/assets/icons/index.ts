@@ -66,6 +66,10 @@ import IconLogout16Outline from "./actions/Logout-16-Outline.svg?react";
 import IconLogout20Outline from "./actions/Logout-20-Outline.svg?react";
 import IconLogout24Outline from "./actions/Logout-24-Outline.svg?react";
 import IconLogout32Outline from "./actions/Logout-32-Outline.svg?react";
+import IconMenu16Outline from "./actions/Menu-16-Outline.svg?react";
+import IconMenu20Outline from "./actions/Menu-20-Outline.svg?react";
+import IconMenu24Outline from "./actions/Menu-24-Outline.svg?react";
+import IconMenu32Outline from "./actions/Menu-32-Outline.svg?react";
 import IconMinus16Outline from "./actions/Minus-16-Outline.svg?react";
 import IconMinus24Outline from "./actions/Minus-24-Outline.svg?react";
 import IconMinus32Outline from "./actions/Minus-32-Outline.svg?react";
@@ -370,6 +374,10 @@ export {
     IconLogout20Outline,
     IconLogout24Outline,
     IconLogout32Outline,
+    IconMenu16Outline,
+    IconMenu20Outline,
+    IconMenu24Outline,
+    IconMenu32Outline,
     IconMinus16Outline,
     IconMinus24Outline,
     IconMinus32Outline,
