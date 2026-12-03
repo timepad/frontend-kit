@@ -1,4 +1,8 @@
 //actions
+import IconBell16Outline from "./actions/Bell-16-Outline.svg?react";
+import IconBell20Outline from "./actions/Bell-20-Outline.svg?react";
+import IconBell24Outline from "./actions/Bell-24-Outline.svg?react";
+import IconBell32Outline from "./actions/Bell-32-Outline.svg?react";
 import IconCheck16Outline from "./actions/Check-16-Outline.svg?react";
 import IconCheck24Outline from "./actions/Check-24-Outline.svg?react";
 import IconCheck32Outline from "./actions/Check-32-Outline.svg?react";
@@ -209,31 +213,35 @@ import IconUser32Outline from "./objects/User-32-Outline.svg?react";
 import IconDocument24Fill from "./objects/Document-24-Fill.svg?react";
 import IconDocument32Fill from "./objects/Document-32-Fill.svg?react";
 
-//people&communications
-import IconMail16Fill from "./people&communications/Mail-16-Fill.svg?react";
-import IconMail16Outline from "./people&communications/Mail-16-Outline.svg?react";
-import IconMail20Fill from "./people&communications/Mail-20-Fill.svg?react";
-import IconMail20Outline from "./people&communications/Mail-20-Outline.svg?react";
-import IconMail24Fill from "./people&communications/Mail-24-Fill.svg?react";
-import IconMail24Outline from "./people&communications/Mail-24-Outline.svg?react";
-import IconMail32Fill from "./people&communications/Mail-32-Fill.svg?react";
-import IconMail32Outline from "./people&communications/Mail-32-Outline.svg?react";
-import IconMailCog16Outline from "./people&communications/MailCog-16-Outline.svg?react";
-import IconMailCog20Outline from "./people&communications/MailCog-20-Outline.svg?react";
-import IconMailCog24Outline from "./people&communications/MailCog-24-Outline.svg?react";
-import IconMailCog32Outline from "./people&communications/MailCog-32-Outline.svg?react";
-import IconPhone16Fill from "./people&communications/Phone-16-Fill.svg?react";
-import IconPhone16Outline from "./people&communications/Phone-16-Outline.svg?react";
-import IconPhone20Fill from "./people&communications/Phone-20-Fill.svg?react";
-import IconPhone20Outline from "./people&communications/Phone-20-Outline.svg?react";
-import IconPhone24Fill from "./people&communications/Phone-24-Fill.svg?react";
-import IconPhone24Outline from "./people&communications/Phone-24-Outline.svg?react";
-import IconPhone32Fill from "./people&communications/Phone-32-Fill.svg?react";
-import IconPhone32Outline from "./people&communications/Phone-32-Outline.svg?react";
+//people
+import IconMail16Fill from "./people/Mail-16-Fill.svg?react";
+import IconMail16Outline from "./people/Mail-16-Outline.svg?react";
+import IconMail20Fill from "./people/Mail-20-Fill.svg?react";
+import IconMail20Outline from "./people/Mail-20-Outline.svg?react";
+import IconMail24Fill from "./people/Mail-24-Fill.svg?react";
+import IconMail24Outline from "./people/Mail-24-Outline.svg?react";
+import IconMail32Fill from "./people/Mail-32-Fill.svg?react";
+import IconMail32Outline from "./people/Mail-32-Outline.svg?react";
+import IconMailCog16Outline from "./people/MailCog-16-Outline.svg?react";
+import IconMailCog20Outline from "./people/MailCog-20-Outline.svg?react";
+import IconMailCog24Outline from "./people/MailCog-24-Outline.svg?react";
+import IconMailCog32Outline from "./people/MailCog-32-Outline.svg?react";
+import IconPhone16Fill from "./people/Phone-16-Fill.svg?react";
+import IconPhone16Outline from "./people/Phone-16-Outline.svg?react";
+import IconPhone20Fill from "./people/Phone-20-Fill.svg?react";
+import IconPhone20Outline from "./people/Phone-20-Outline.svg?react";
+import IconPhone24Fill from "./people/Phone-24-Fill.svg?react";
+import IconPhone24Outline from "./people/Phone-24-Outline.svg?react";
+import IconPhone32Fill from "./people/Phone-32-Fill.svg?react";
+import IconPhone32Outline from "./people/Phone-32-Outline.svg?react";
 
 
 export {
     //actions
+    IconBell16Outline,
+    IconBell20Outline,
+    IconBell24Outline,
+    IconBell32Outline,
     IconCheck16Outline,
     IconCheck24Outline,
     IconCheck32Outline,
@@ -444,7 +452,7 @@ export {
     IconDocument24Fill,
     IconDocument32Fill,
 
-    //people&communications
+    //people
     IconMail16Fill,
     IconMail16Outline,
     IconMail20Fill,
