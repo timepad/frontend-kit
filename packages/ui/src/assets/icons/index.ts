@@ -41,6 +41,8 @@ import IconEdit32Fill from "./actions/Edit-32-Fill.svg?react";
 import IconEdit32Outline from "./actions/Edit-32-Outline.svg?react";
 import IconHeart16Fill from "./actions/Heart-16-Fill.svg?react";
 import IconHeart16Outline from "./actions/Heart-16-Outline.svg?react";
+import IconHeart20Fill from "./actions/Heart-20-Fill.svg?react";
+import IconHeart20Outline from "./actions/Heart-20-Outline.svg?react";
 import IconHeart24Fill from "./actions/Heart-24-Fill.svg?react";
 import IconHeart24Outline from "./actions/Heart-24-Outline.svg?react";
 import IconHeart32Fill from "./actions/Heart-32-Fill.svg?react";
@@ -234,6 +236,10 @@ import IconPhone24Fill from "./people/Phone-24-Fill.svg?react";
 import IconPhone24Outline from "./people/Phone-24-Outline.svg?react";
 import IconPhone32Fill from "./people/Phone-32-Fill.svg?react";
 import IconPhone32Outline from "./people/Phone-32-Outline.svg?react";
+import IconUserCircle16Outline from "./people/UserCircle-16-Outline.svg?react";
+import IconUserCircle20Outline from "./people/UserCircle-20-Outline.svg?react";
+import IconUserCircle24Outline from "./people/UserCircle-24-Outline.svg?react";
+import IconUserCircle32Outline from "./people/UserCircle-32-Outline.svg?react";
 
 
 export {
@@ -280,6 +286,8 @@ export {
     IconEdit32Outline,
     IconHeart16Fill,
     IconHeart16Outline,
+    IconHeart20Fill,
+    IconHeart20Outline,
     IconHeart24Fill,
     IconHeart24Outline,
     IconHeart32Fill,
@@ -473,4 +481,8 @@ export {
     IconPhone24Outline,
     IconPhone32Fill,
     IconPhone32Outline,
+    IconUserCircle16Outline,
+    IconUserCircle20Outline,
+    IconUserCircle24Outline,
+    IconUserCircle32Outline,
 };
