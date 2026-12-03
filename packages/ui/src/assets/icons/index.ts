@@ -221,10 +221,18 @@ import IconCirclePercentage16Outline from "./objects/CirclePercentage-16-Outline
 import IconCirclePercentage20Outline from "./objects/CirclePercentage-20-Outline.svg?react";
 import IconCirclePercentage24Outline from "./objects/CirclePercentage-24-Outline.svg?react";
 import IconCirclePercentage32Outline from "./objects/CirclePercentage-32-Outline.svg?react";
+import IconClipboardList16Outline from "./objects/ClipboardList-16-Outline.svg?react";
+import IconClipboardList20Outline from "./objects/ClipboardList-20-Outline.svg?react";
+import IconClipboardList24Outline from "./objects/ClipboardList-24-Outline.svg?react";
+import IconClipboardList32Outline from "./objects/ClipboardList-32-Outline.svg?react";
 import IconContract16Outline from "./objects/Contract-16-Outline.svg?react";
 import IconContract20Outline from "./objects/Contract-20-Outline.svg?react";
 import IconContract24Outline from "./objects/Contract-24-Outline.svg?react";
 import IconContract32Outline from "./objects/Contract-32-Outline.svg?react";
+import IconCreditCard16Outline from "./objects/CreditCard-16-Outline.svg?react";
+import IconCreditCard20Outline from "./objects/CreditCard-20-Outline.svg?react";
+import IconCreditCard24Outline from "./objects/CreditCard-24-Outline.svg?react";
+import IconCreditCard32Outline from "./objects/CreditCard-32-Outline.svg?react";
 import IconCreditCardRefund16Outline from "./objects/CreditCardRefund-16-Outline.svg?react";
 import IconCreditCardRefund20Outline from "./objects/CreditCardRefund-20-Outline.svg?react";
 import IconCreditCardRefund24Outline from "./objects/CreditCardRefund-24-Outline.svg?react";
@@ -517,10 +525,18 @@ export {
     IconCirclePercentage20Outline,
     IconCirclePercentage24Outline,
     IconCirclePercentage32Outline,
+    IconClipboardList16Outline,
+    IconClipboardList20Outline,
+    IconClipboardList24Outline,
+    IconClipboardList32Outline,
     IconContract16Outline,
     IconContract20Outline,
     IconContract24Outline,
     IconContract32Outline,
+    IconCreditCard16Outline,
+    IconCreditCard20Outline,
+    IconCreditCard24Outline,
+    IconCreditCard32Outline,
     IconCreditCardRefund16Outline,
     IconCreditCardRefund20Outline,
     IconCreditCardRefund24Outline,
