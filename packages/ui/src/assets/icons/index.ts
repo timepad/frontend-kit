@@ -50,6 +50,7 @@ import IconHide32Outline from "./actions/Hide-32-Outline.svg?react";
 import IconLink16Outline from "./actions/Link-16-Outline.svg?react";
 import IconLink24Outline from "./actions/Link-24-Outline.svg?react";
 import IconLink32Outline from "./actions/Link-32-Outline.svg?react";
+import IconClock24Fill from "./actions/Clock-24-Fill.svg?react";
 import IconLock16Fill from "./actions/Lock-16-Fill.svg?react";
 import IconLock16Outline from "./actions/Lock-16-Outline.svg?react";
 import IconLock24Fill from "./actions/Lock-24-Fill.svg?react";
@@ -264,6 +265,7 @@ export {
     IconLink16Outline,
     IconLink24Outline,
     IconLink32Outline,
+    IconClock24Fill,
     IconLock16Fill,
     IconLock16Outline,
     IconLock24Fill,
