@@ -56,7 +56,7 @@ const meta = {
     },
     verticalPadding: {
       control: "select",
-      options: [0, 4, 10],
+      options: [0, 4, 10, 16],
     },
     align: {
       control: "inline-radio",

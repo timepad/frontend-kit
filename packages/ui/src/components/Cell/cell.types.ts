@@ -4,7 +4,7 @@ import type { ParagraphVariantTag } from "../Typography";
 
 export type CellHorizontalPadding = 0 | 8 | 12 | 16;
 
-export type CellVerticalPadding = 0 | 4 | 10;
+export type CellVerticalPadding = 0 | 4 | 10 | 16;
 
 export type CellAlign = "center" | "top";
 
