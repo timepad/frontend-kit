@@ -14,11 +14,12 @@ export interface ICellProps extends HTMLAttributes<HTMLDivElement> {
   align?: CellAlign;
   backgroundColor?: string;
   withSeparator?: boolean;
+  withHover?: boolean;
 }
 
 export type ICellBaseProps = PropsWithChildren<HTMLAttributes<HTMLDivElement>>;
 
-export type CellLabelTag = Extract<ParagraphVariantTag, "P3 REGULAR" | "P4 REGULAR" | "P3 SEMIBOLD">;
+export type CellLabelTag = Extract<ParagraphVariantTag, "P3 REGULAR" | "P4 REGULAR" | "P3 SEMIBOLD" | "P4 SEMIBOLD">;
 
 export interface ICellLabelProps extends HTMLAttributes<HTMLDivElement> {
   tag?: CellLabelTag;

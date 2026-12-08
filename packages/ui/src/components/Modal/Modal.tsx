@@ -32,14 +32,14 @@ const ModalRoot: FC<PropsWithChildren<IModalProps>> = ({
     onOpenChange,
   });
 
-  const { isMobilePortraitMax } = useMedia();
+  const { mobile } = useMedia();
   const {
     contentStyles,
     handlePointerDown,
     handlePointerMove,
     finishDragging,
     resetDrag,
-  } = useDragPanel(onOpenChange ? dismissTop : undefined, isMobilePortraitMax);
+  } = useDragPanel(onOpenChange ? dismissTop : undefined, mobile);
 
   useEffect(() => {
     const dialog = dialogRef.current;
@@ -85,20 +85,20 @@ const ModalRoot: FC<PropsWithChildren<IModalProps>> = ({
     dismissTop("backdrop");
   };
 
-  const modalSize = isMobilePortraitMax ? "s" : size;
+  const modalSize = mobile ? "s" : size;
   const showFooterDivider = modalSize !== "s" && withFooterDivider;
 
   const contextValue = useMemo(() => {
     return {
       size: modalSize,
-      footerDirection: isMobilePortraitMax ? "column" : footerDirection,
+      footerDirection: mobile ? "column" : footerDirection,
       headerAlign,
-      isMobileDevice: isMobilePortraitMax,
+      isMobileDevice: mobile,
       withFooterDivider: showFooterDivider,
       closeSelf,
     } satisfies IModalContextValue;
   }, [
-    isMobilePortraitMax,
+    mobile,
     modalSize,
     footerDirection,
     headerAlign,
@@ -118,7 +118,7 @@ const ModalRoot: FC<PropsWithChildren<IModalProps>> = ({
     "modal",
     "content",
   )({
-    mobile: isMobilePortraitMax,
+    mobile,
   });
 
   return (
@@ -130,7 +130,7 @@ const ModalRoot: FC<PropsWithChildren<IModalProps>> = ({
     >
       <LayerHost>
         <div className={contentClassName} style={contentStyles}>
-          {isMobilePortraitMax && onOpenChange && (
+          {mobile && onOpenChange && (
             <div
               aria-hidden="true"
               className={component("modal", "drag-panel")()}

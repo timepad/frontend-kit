@@ -19,7 +19,7 @@ export const Accordion: FC<IAccordionProps> = ({
   divider = false,
   ...rest
 }) => {
-  const { isMobilePortraitMax } = useMedia();
+  const { mobile } = useMedia();
   const contentId = useId();
   const [uncontrolledOpen, setUncontrolledOpen] = useState(open);
 
@@ -39,7 +39,7 @@ export const Accordion: FC<IAccordionProps> = ({
 
   const accordionClassName = classNames(
     component("accordion")({
-      mobile: isMobilePortraitMax,
+      mobile,
       expanded,
       divider,
     }),

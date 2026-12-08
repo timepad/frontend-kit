@@ -1,12 +1,6 @@
-const Styles = {
-  "rsp-mobile-max": 1024 - 0.4,
-  "rsp-mobile-portrait-max": 736 - 0.4,
-} as const;
-
 export const Media = {
-  isMobilePortraitMax: `(max-width: ${Styles["rsp-mobile-portrait-max"]}px)`,
-  isMobileMax: `(max-width: ${Styles["rsp-mobile-max"]}px)`,
-  isTabletMax: `((min-width: ${Styles["rsp-mobile-portrait-max"]}px) and (max-width: ${Styles["rsp-mobile-max"]}px))`,
+  mobile: "(max-width: 767px)",
+  tablet: "(min-width: 768px) and (max-width: 1279px)",
 } as const;
 
 export type CustomMedia = Record<string, number | string | undefined>;

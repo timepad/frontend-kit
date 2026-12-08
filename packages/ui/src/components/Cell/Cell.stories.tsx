@@ -30,7 +30,11 @@ type CellStoryArgs = ICellProps & {
   tag?: CellLabelTag;
 };
 
-const cellLabelTags: CellLabelTag[] = ["P3 REGULAR", "P4 REGULAR", "P3 SEMIBOLD"];
+const cellLabelTags: CellLabelTag[] = [
+  "P3 REGULAR",
+  "P4 REGULAR",
+  "P3 SEMIBOLD",
+];
 
 const meta = {
   title: "Components/Cell",
@@ -72,6 +76,10 @@ const meta = {
       control: "boolean",
       table: { disable: true },
     },
+    withHover: {
+      name: "Hover",
+      control: "boolean",
+    },
     tag: {
       name: "Label",
       control: "select",
@@ -84,6 +92,7 @@ const meta = {
     horizontalPadding: 0,
     verticalPadding: 0,
     backgroundColor: "var(--fk-bg-primary)",
+    withHover: false,
   },
 } satisfies Meta<CellStoryArgs>;
 
@@ -100,7 +109,8 @@ const leftIconBgStyle: CSSProperties = {
   background: "var(--fk-bg-secondary)",
 };
 
-const longCaption = "Описание в три строки максимум, а остально будет обрезаться троеточием барабарабарабара береберебере барабарабарабара береберебере барабарабарабара береберебере места ещё много очень, очень много места";
+const longCaption =
+  "Описание в три строки максимум, а остально будет обрезаться троеточием барабарабарабара береберебере барабарабарабара береберебере барабарабарабара береберебере места ещё много очень, очень много места";
 const listCaption = "Описание в три строки максимум";
 
 const listCellProps: ICellProps = {
@@ -120,12 +130,14 @@ const cellStoryProps = ({
   verticalPadding,
   backgroundColor,
   withSeparator,
+  withHover
 }: ICellProps): ICellProps => ({
   align,
   horizontalPadding,
   verticalPadding,
   backgroundColor: resolveCellBackground(backgroundColor),
   withSeparator,
+  withHover,
 });
 
 export const Default: Story = {
@@ -150,12 +162,21 @@ export const Default: Story = {
         <Cell.Content>
           <Cell.Content.Text>
             <Cell.Content.Text.Label>
-              Заголовок в три строки максимум, остальное обрезается тремя точками в конце. Заголовок в три строки максимум, остальное обрезается тремя точками в конце
+              Заголовок в три строки максимум, остальное обрезается тремя
+              точками в конце. Заголовок в три строки максимум, остальное
+              обрезается тремя точками в конце
             </Cell.Content.Text.Label>
             <Cell.Content.Text.Caption>{longCaption}</Cell.Content.Text.Caption>
           </Cell.Content.Text>
           <Cell.Content.Right>
-            <div style={{display: "flex", alignItems: "center", cursor: "pointer"}} onClick={() => alert("клик")}>
+            <div
+              style={{
+                display: "flex",
+                alignItems: "center",
+                cursor: "pointer",
+              }}
+              onClick={() => alert("клик")}
+            >
               <Typography.Paragraph tag="P4 REGULAR">Data</Typography.Paragraph>
               <IconChevronRight16Outline aria-hidden="true" />
             </div>
@@ -179,7 +200,11 @@ export const TextOnly: Story = {
     tag: labelArgType,
   },
   render: (args) => {
-    const { withSeparator = false, tag = "P4 REGULAR", ...cellArgs } = args as CellStoryArgs;
+    const {
+      withSeparator = false,
+      tag = "P4 REGULAR",
+      ...cellArgs
+    } = args as CellStoryArgs;
 
     return (
       <Cell {...cellStoryProps({ ...cellArgs, withSeparator })}>
@@ -208,14 +233,22 @@ export const CaptionAboveText: Story = {
     tag: labelArgType,
   },
   render: (args) => {
-    const { withSeparator = false, tag = "P3 REGULAR", ...cellArgs } = args as CellStoryArgs;
+    const {
+      withSeparator = false,
+      tag = "P3 REGULAR",
+      ...cellArgs
+    } = args as CellStoryArgs;
 
     return (
       <Cell {...cellStoryProps({ ...cellArgs, align: "top", withSeparator })}>
         <Cell.Content>
           <Cell.Content.Text>
-            <Cell.Content.Text.Caption>Описание сверху</Cell.Content.Text.Caption>
-            <Cell.Content.Text.Label tag={tag}>Заголовок снизу</Cell.Content.Text.Label>
+            <Cell.Content.Text.Caption>
+              Описание сверху
+            </Cell.Content.Text.Caption>
+            <Cell.Content.Text.Label tag={tag}>
+              Заголовок снизу
+            </Cell.Content.Text.Label>
           </Cell.Content.Text>
         </Cell.Content>
       </Cell>
@@ -237,19 +270,31 @@ export const TextAboveCaption: Story = {
     tag: labelArgType,
   },
   render: (args) => {
-    const { withSeparator = false, tag = "P3 REGULAR", ...cellArgs } = args as CellStoryArgs;
+    const {
+      withSeparator = false,
+      tag = "P3 REGULAR",
+      ...cellArgs
+    } = args as CellStoryArgs;
 
     return (
-        <Cell {...cellStoryProps({ ...cellArgs, horizontalPadding: 0, withSeparator })}>
-          <Cell.Content>
-            <Cell.Content.Text>
-              <Cell.Content.Text.Label tag={tag}>Только текстовый блок</Cell.Content.Text.Label>
-              <Cell.Content.Text.Caption>
-                Левый и правый слоты опциональны
-              </Cell.Content.Text.Caption>
-            </Cell.Content.Text>
-          </Cell.Content>
-        </Cell>
+      <Cell
+        {...cellStoryProps({
+          ...cellArgs,
+          horizontalPadding: 0,
+          withSeparator,
+        })}
+      >
+        <Cell.Content>
+          <Cell.Content.Text>
+            <Cell.Content.Text.Label tag={tag}>
+              Только текстовый блок
+            </Cell.Content.Text.Label>
+            <Cell.Content.Text.Caption>
+              Левый и правый слоты опциональны
+            </Cell.Content.Text.Caption>
+          </Cell.Content.Text>
+        </Cell.Content>
+      </Cell>
     );
   },
 };
@@ -267,7 +312,11 @@ export const WithAvatar: Story = {
     tag: labelArgType,
   },
   render: (args) => {
-    const { withSeparator = false, tag = "P3 REGULAR", ...cellArgs } = args as CellStoryArgs;
+    const {
+      withSeparator = false,
+      tag = "P3 REGULAR",
+      ...cellArgs
+    } = args as CellStoryArgs;
 
     return (
       <Cell {...cellStoryProps({ ...cellArgs, withSeparator })}>
@@ -276,8 +325,53 @@ export const WithAvatar: Story = {
         </Cell.Left>
         <Cell.Content>
           <Cell.Content.Text>
-            <Cell.Content.Text.Label tag={tag}>Алексей Ветров</Cell.Content.Text.Label>
+            <Cell.Content.Text.Label tag={tag}>
+              Алексей Ветров
+            </Cell.Content.Text.Label>
             <Cell.Content.Text.Caption>Онлайн</Cell.Content.Text.Caption>
+          </Cell.Content.Text>
+          <Cell.Content.Right>
+            <IconChevronRight16Outline aria-hidden="true" />
+          </Cell.Content.Right>
+        </Cell.Content>
+      </Cell>
+    );
+  },
+};
+
+export const WithHover: Story = {
+  args: {
+    withHover: true,
+    withSeparator: false,
+    tag: "P3 REGULAR",
+  },
+  argTypes: {
+    align: { table: { disable: true } },
+    withSeparator: {
+      table: { disable: false },
+    },
+    tag: labelArgType,
+  },
+  render: (args) => {
+    const {
+      withSeparator = false,
+      tag = "P3 REGULAR",
+      ...cellArgs
+    } = args as CellStoryArgs;
+
+    return (
+      <Cell {...cellStoryProps({ ...cellArgs, withSeparator })}>
+        <Cell.Left>
+          <Avatar text="Алексей Ветров" size={40} />
+        </Cell.Left>
+        <Cell.Content>
+          <Cell.Content.Text>
+            <Cell.Content.Text.Label tag={tag}>
+              Алексей Ветров
+            </Cell.Content.Text.Label>
+            <Cell.Content.Text.Caption>
+              Наведите курсор на ячейку
+            </Cell.Content.Text.Caption>
           </Cell.Content.Text>
           <Cell.Content.Right>
             <IconChevronRight16Outline aria-hidden="true" />
@@ -294,7 +388,7 @@ export const List: Story = {
   },
   render: () => (
     <div>
-      <Cell {...listCellProps} withSeparator>
+      <Cell {...listCellProps} withHover withSeparator>
         <Cell.Left>
           <span style={leftIconBgStyle}>
             <IconHeart24Outline />
@@ -306,15 +400,24 @@ export const List: Story = {
             <Cell.Content.Text.Caption>{listCaption}</Cell.Content.Text.Caption>
           </Cell.Content.Text>
           <Cell.Content.Right>
-            <div style={{display: "flex", alignItems: 'center', color: "var(--fk-icon-tertiary)"}}>
+            <div
+              style={{
+                display: "flex",
+                alignItems: "center",
+                color: "var(--fk-icon-tertiary)",
+              }}
+            >
               <Counter size="m" value={100} />
-              <IconChevronRight24Outline style={{ cursor: "pointer" }} onClick={() => alert("клик")} />
+              <IconChevronRight24Outline
+                style={{ cursor: "pointer" }}
+                onClick={() => alert("клик")}
+              />
             </div>
           </Cell.Content.Right>
         </Cell.Content>
       </Cell>
 
-      <Cell {...listCellProps} withSeparator>
+      <Cell {...listCellProps} withHover withSeparator>
         <Cell.Left>
           <span style={leftIconBgStyle}>
             <IconHeart24Outline />
@@ -326,7 +429,13 @@ export const List: Story = {
             <Cell.Content.Text.Caption>{listCaption}</Cell.Content.Text.Caption>
           </Cell.Content.Text>
           <Cell.Content.Right>
-            <div style={{display: "flex", alignItems: 'center', columnGap: "12px"}}>
+            <div
+              style={{
+                display: "flex",
+                alignItems: "center",
+                columnGap: "12px",
+              }}
+            >
               <IconButton
                 size="s"
                 variant="secondary"
@@ -344,7 +453,7 @@ export const List: Story = {
         </Cell.Content>
       </Cell>
 
-      <Cell {...listCellProps} withSeparator>
+      <Cell {...listCellProps} withHover withSeparator>
         <Cell.Left>
           <span style={leftIconBgStyle}>
             <IconHeart24Outline />
@@ -366,7 +475,7 @@ export const List: Story = {
         </Cell.Content>
       </Cell>
 
-      <Cell {...listCellProps}>
+      <Cell {...listCellProps} withHover>
         <Cell.Left>
           <span style={leftIconBgStyle}>
             <IconHeart24Outline />
@@ -378,7 +487,12 @@ export const List: Story = {
             <Cell.Content.Text.Caption>{listCaption}</Cell.Content.Text.Caption>
           </Cell.Content.Text>
           <Cell.Content.Right>
-            <Typography.Paragraph style={{color: "var(--fk-text-secondary)"}} tag="P4 REGULAR">Data</Typography.Paragraph>
+            <Typography.Paragraph
+              style={{ color: "var(--fk-text-secondary)" }}
+              tag="P4 REGULAR"
+            >
+              Data
+            </Typography.Paragraph>
           </Cell.Content.Right>
         </Cell.Content>
       </Cell>
