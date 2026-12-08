@@ -4,7 +4,7 @@ import type { ParagraphVariantTag } from "../Typography";
 
 export type CellHorizontalPadding = 0 | 8 | 12 | 16;
 
-export type CellVerticalPadding = 0 | 4 | 10;
+export type CellVerticalPadding = 0 | 4 | 10 | 16;
 
 export type CellAlign = "center" | "top";
 
@@ -14,6 +14,7 @@ export interface ICellProps extends HTMLAttributes<HTMLDivElement> {
   align?: CellAlign;
   backgroundColor?: string;
   withSeparator?: boolean;
+  withHover?: boolean;
 }
 
 export type ICellBaseProps = PropsWithChildren<HTMLAttributes<HTMLDivElement>>;

@@ -50,6 +50,7 @@ import IconHide32Outline from "./actions/Hide-32-Outline.svg?react";
 import IconLink16Outline from "./actions/Link-16-Outline.svg?react";
 import IconLink24Outline from "./actions/Link-24-Outline.svg?react";
 import IconLink32Outline from "./actions/Link-32-Outline.svg?react";
+import IconClock24Fill from "./actions/Clock-24-Fill.svg?react";
 import IconLock16Fill from "./actions/Lock-16-Fill.svg?react";
 import IconLock16Outline from "./actions/Lock-16-Outline.svg?react";
 import IconLock24Fill from "./actions/Lock-24-Fill.svg?react";
@@ -106,6 +107,7 @@ import IconUnlocked32Fill from "./actions/Unlocked-32-Fill.svg?react";
 import IconUnlocked32Outline from "./actions/Unlocked-32-Outline.svg?react";
 
 //alerts
+import IconAlertOctagon24Fill from "./alerts/AlertOctagon-24-Fill.svg?react";
 import IconInfoCircle16Fill from "./alerts/InfoCircle-16-Fill.svg?react";
 import IconInfoCircle16Outline from "./alerts/InfoCircle-16-Outline.svg?react";
 import IconInfoCircle24Fill from "./alerts/InfoCircle-24-Fill.svg?react";
@@ -178,6 +180,7 @@ import IconRedo16Outline from "./arrows/Redo-16-Outline.svg?react";
 import IconRedo24Outline from "./arrows/Redo-24-Outline.svg?react";
 import IconRedo32Outline from "./arrows/Redo-32-Outline.svg?react";
 import IconRefresh16Outline from "./arrows/Refresh-16-Outline.svg?react";
+import IconRefresh20Outline from "./arrows/Refresh-20-Outline.svg?react";
 import IconRefresh24Outline from "./arrows/Refresh-24-Outline.svg?react";
 import IconRefresh32Outline from "./arrows/Refresh-32-Outline.svg?react";
 import IconSort16Outline from "./arrows/Sort-16-Outline.svg?react";
@@ -194,6 +197,14 @@ import IconUndo32Outline from "./arrows/Undo-32-Outline.svg?react";
 import IconAddUser16Outline from "./objects/AddUser-16-Outline.svg?react";
 import IconAddUser24Outline from "./objects/AddUser-24-Outline.svg?react";
 import IconAddUser32Outline from "./objects/AddUser-32-Outline.svg?react";
+import IconCompany16Fill from "./objects/Company-16-Fill.svg?react";
+import IconCompany16Outline from "./objects/Company-16-Outline.svg?react";
+import IconCompany20Fill from "./objects/Company-20-Fill.svg?react";
+import IconCompany20Outline from "./objects/Company-20-Outline.svg?react";
+import IconCompany24Fill from "./objects/Company-24-Fill.svg?react";
+import IconCompany24Outline from "./objects/Company-24-Outline.svg?react";
+import IconCompany32Fill from "./objects/Company-32-Fill.svg?react";
+import IconCompany32Outline from "./objects/Company-32-Outline.svg?react";
 import IconUser16Outline from "./objects/User-16-Outline.svg?react";
 import IconUser24Outline from "./objects/User-24-Outline.svg?react";
 import IconUser32Outline from "./objects/User-32-Outline.svg?react";
@@ -254,6 +265,7 @@ export {
     IconLink16Outline,
     IconLink24Outline,
     IconLink32Outline,
+    IconClock24Fill,
     IconLock16Fill,
     IconLock16Outline,
     IconLock24Fill,
@@ -310,6 +322,7 @@ export {
     IconUnlocked32Outline,
 
     //alerts
+    IconAlertOctagon24Fill,
     IconInfoCircle16Fill,
     IconInfoCircle16Outline,
     IconInfoCircle24Fill,
@@ -382,6 +395,7 @@ export {
     IconRedo24Outline,
     IconRedo32Outline,
     IconRefresh16Outline,
+    IconRefresh20Outline,
     IconRefresh24Outline,
     IconRefresh32Outline,
     IconSort16Outline,
@@ -398,6 +412,14 @@ export {
     IconAddUser16Outline,
     IconAddUser24Outline,
     IconAddUser32Outline,
+    IconCompany16Fill,
+    IconCompany16Outline,
+    IconCompany20Fill,
+    IconCompany20Outline,
+    IconCompany24Fill,
+    IconCompany24Outline,
+    IconCompany32Fill,
+    IconCompany32Outline,
     IconUser16Outline,
     IconUser24Outline,
     IconUser32Outline,
