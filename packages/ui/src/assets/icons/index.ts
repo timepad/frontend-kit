@@ -74,6 +74,10 @@ import IconPlusCircle24Fill from "./actions/PlusCircle-24-Fill.svg?react";
 import IconPlusCircle24Outline from "./actions/PlusCircle-24-Outline.svg?react";
 import IconPlusCircle32Fill from "./actions/PlusCircle-32-Fill.svg?react";
 import IconPlusCircle32Outline from "./actions/PlusCircle-32-Outline.svg?react";
+import IconSend16Fill from "./actions/Send-16-Fill.svg?react";
+import IconSend20Fill from "./actions/Send-20-Fill.svg?react";
+import IconSend24Fill from "./actions/Send-24-Fill.svg?react";
+import IconSend32Fill from "./actions/Send-32-Fill.svg?react";
 import IconShow16Fill from "./actions/Show-16-Fill.svg?react";
 import IconShow16Outline from "./actions/Show-16-Outline.svg?react";
 import IconShow24Fill from "./actions/Show-24-Fill.svg?react";
@@ -118,6 +122,10 @@ import IconInfoHexagon24Fill from "./alerts/InfoHexagon-24-Fill.svg?react";
 import IconInfoHexagon24Outline from "./alerts/InfoHexagon-24-Outline.svg?react";
 import IconInfoHexagon32Fill from "./alerts/InfoHexagon-32-Fill.svg?react";
 import IconInfoHexagon32Outline from "./alerts/InfoHexagon-32-Outline.svg?react";
+import IconMessage16Fill from "./alerts/Message-16-Fill.svg?react";
+import IconMessage20Fill from "./alerts/Message-20-Fill.svg?react";
+import IconMessage24Fill from "./alerts/Message-24-Fill.svg?react";
+import IconMessage32Fill from "./alerts/Message-32-Fill.svg?react";
 import IconQuestionCircle16Fill from "./alerts/QuestionCircle-16-Fill.svg?react";
 import IconQuestionCircle16Outline from "./alerts/QuestionCircle-16-Outline.svg?react";
 import IconQuestionCircle24Fill from "./alerts/QuestionCircle-24-Fill.svg?react";
@@ -194,11 +202,47 @@ import IconUndo32Outline from "./arrows/Undo-32-Outline.svg?react";
 import IconAddUser16Outline from "./objects/AddUser-16-Outline.svg?react";
 import IconAddUser24Outline from "./objects/AddUser-24-Outline.svg?react";
 import IconAddUser32Outline from "./objects/AddUser-32-Outline.svg?react";
+import IconBrandVK16Fill from "./objects/BrandVK-16-Fill.svg?react";
+import IconBrandVK20Fill from "./objects/BrandVK-20-Fill.svg?react";
+import IconBrandVK24Fill from "./objects/BrandVK-24-Fill.svg?react";
+import IconBrandVK32Fill from "./objects/BrandVK-32-Fill.svg?react";
+import IconChartAreaLine16Fill from "./objects/ChartAreaLine-16-Fill.svg?react";
+import IconChartAreaLine20Fill from "./objects/ChartAreaLine-20-Fill.svg?react";
+import IconChartAreaLine24Fill from "./objects/ChartAreaLine-24-Fill.svg?react";
+import IconChartAreaLine32Fill from "./objects/ChartAreaLine-32-Fill.svg?react";
+import IconCreditCard16Fill from "./objects/CreditCard-16-Fill.svg?react";
+import IconCreditCard20Fill from "./objects/CreditCard-20-Fill.svg?react";
+import IconCreditCard24Fill from "./objects/CreditCard-24-Fill.svg?react";
+import IconCreditCard32Fill from "./objects/CreditCard-32-Fill.svg?react";
 import IconUser16Outline from "./objects/User-16-Outline.svg?react";
 import IconUser24Outline from "./objects/User-24-Outline.svg?react";
 import IconUser32Outline from "./objects/User-32-Outline.svg?react";
 import IconDocument24Fill from "./objects/Document-24-Fill.svg?react";
 import IconDocument32Fill from "./objects/Document-32-Fill.svg?react";
+import IconFileSettings16Fill from "./objects/FileSettings-16-Fill.svg?react";
+import IconFileSettings20Fill from "./objects/FileSettings-20-Fill.svg?react";
+import IconFileSettings24Fill from "./objects/FileSettings-24-Fill.svg?react";
+import IconFileSettings32Fill from "./objects/FileSettings-32-Fill.svg?react";
+import IconHeadset16Fill from "./objects/Headset-16-Fill.svg?react";
+import IconHeadset20Fill from "./objects/Headset-20-Fill.svg?react";
+import IconHeadset24Fill from "./objects/Headset-24-Fill.svg?react";
+import IconHeadset32Fill from "./objects/Headset-32-Fill.svg?react";
+import IconId16Fill from "./objects/Id-16-Fill.svg?react";
+import IconId20Fill from "./objects/Id-20-Fill.svg?react";
+import IconId24Fill from "./objects/Id-24-Fill.svg?react";
+import IconId32Fill from "./objects/Id-32-Fill.svg?react";
+import IconMail16Fill from "./objects/Mail-16-Fill.svg?react";
+import IconMail20Fill from "./objects/Mail-20-Fill.svg?react";
+import IconMail24Fill from "./objects/Mail-24-Fill.svg?react";
+import IconMail32Fill from "./objects/Mail-32-Fill.svg?react";
+import IconPalette16Fill from "./objects/Palette-16-Fill.svg?react";
+import IconPalette20Fill from "./objects/Palette-20-Fill.svg?react";
+import IconPalette24Fill from "./objects/Palette-24-Fill.svg?react";
+import IconPalette32Fill from "./objects/Palette-32-Fill.svg?react";
+import IconPin16Fill from "./objects/Pin-16-Fill.svg?react";
+import IconPin20Fill from "./objects/Pin-20-Fill.svg?react";
+import IconPin24Fill from "./objects/Pin-24-Fill.svg?react";
+import IconPin32Fill from "./objects/Pin-32-Fill.svg?react";
 
 
 export {
@@ -278,6 +322,10 @@ export {
     IconPlusCircle24Outline,
     IconPlusCircle32Fill,
     IconPlusCircle32Outline,
+    IconSend16Fill,
+    IconSend20Fill,
+    IconSend24Fill,
+    IconSend32Fill,
     IconShow16Fill,
     IconShow16Outline,
     IconShow24Fill,
@@ -322,6 +370,10 @@ export {
     IconInfoHexagon24Outline,
     IconInfoHexagon32Fill,
     IconInfoHexagon32Outline,
+    IconMessage16Fill,
+    IconMessage20Fill,
+    IconMessage24Fill,
+    IconMessage32Fill,
     IconQuestionCircle16Fill,
     IconQuestionCircle16Outline,
     IconQuestionCircle24Fill,
@@ -398,9 +450,45 @@ export {
     IconAddUser16Outline,
     IconAddUser24Outline,
     IconAddUser32Outline,
+    IconBrandVK16Fill,
+    IconBrandVK20Fill,
+    IconBrandVK24Fill,
+    IconBrandVK32Fill,
+    IconChartAreaLine16Fill,
+    IconChartAreaLine20Fill,
+    IconChartAreaLine24Fill,
+    IconChartAreaLine32Fill,
+    IconCreditCard16Fill,
+    IconCreditCard20Fill,
+    IconCreditCard24Fill,
+    IconCreditCard32Fill,
     IconUser16Outline,
     IconUser24Outline,
     IconUser32Outline,
     IconDocument24Fill,
     IconDocument32Fill,
+    IconFileSettings16Fill,
+    IconFileSettings20Fill,
+    IconFileSettings24Fill,
+    IconFileSettings32Fill,
+    IconHeadset16Fill,
+    IconHeadset20Fill,
+    IconHeadset24Fill,
+    IconHeadset32Fill,
+    IconId16Fill,
+    IconId20Fill,
+    IconId24Fill,
+    IconId32Fill,
+    IconMail16Fill,
+    IconMail20Fill,
+    IconMail24Fill,
+    IconMail32Fill,
+    IconPalette16Fill,
+    IconPalette20Fill,
+    IconPalette24Fill,
+    IconPalette32Fill,
+    IconPin16Fill,
+    IconPin20Fill,
+    IconPin24Fill,
+    IconPin32Fill,
 };
